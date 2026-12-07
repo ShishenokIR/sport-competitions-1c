@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.3.0</Version>
+			<Version>0.4.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -255,6 +255,7 @@
 			<Subsystem>РегистрацияУчастников</Subsystem>
 			<Subsystem>ПроведениеСоревнований</Subsystem>
 			<Subsystem>ИтогиСоревнований</Subsystem>
+			<CommonModule>ПроверкиСоревнований</CommonModule>
 			<Constant>НаименованиеОрганизации</Constant>
 			<Constant>ОтветственноеЛицо</Constant>
 			<Catalog>ВидыСпорта</Catalog>
@@ -288,6 +289,16 @@
 			<Enum>СтатусыРезультата</Enum>
 			<Enum>СтатусыСоревнований</Enum>
 			<Enum>ФорматыУчастия</Enum>
+			<InformationRegister>ПрограммаСоревнований</InformationRegister>
+			<InformationRegister>Допуски</InformationRegister>
+			<InformationRegister>СудейскиеНазначения</InformationRegister>
+			<InformationRegister>Расписание</InformationRegister>
+			<InformationRegister>СтартовыеНомера</InformationRegister>
+			<InformationRegister>ИтоговыеМеста</InformationRegister>
+			<InformationRegister>ПравилаБаллов</InformationRegister>
+			<AccumulationRegister>УчастиеВСоревнованиях</AccumulationRegister>
+			<AccumulationRegister>СпортивныеРезультаты</AccumulationRegister>
+			<AccumulationRegister>ВыданныеНаграды</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

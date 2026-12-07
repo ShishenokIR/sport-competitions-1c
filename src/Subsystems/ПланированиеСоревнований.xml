@@ -20,6 +20,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПланированиеСоревнования</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ФормированиеРасписания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.НазначениеСудей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПрограммаСоревнований</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СудейскиеНазначения</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Расписание</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

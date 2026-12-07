@@ -23,6 +23,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаявкаНаУчастие</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияУчастников</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ДопускСпортсменов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Допуски</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.УчастиеВСоревнованиях</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

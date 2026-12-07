@@ -28,6 +28,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СпортивныеОбъекты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.НаименованиеОрганизации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОтветственноеЛицо</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПравилаБаллов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

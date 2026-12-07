@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.6.1</Version>
+			<Version>0.7.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -306,6 +306,12 @@
 			<AccumulationRegister>УчастиеВСоревнованиях</AccumulationRegister>
 			<AccumulationRegister>СпортивныеРезультаты</AccumulationRegister>
 			<AccumulationRegister>ВыданныеНаграды</AccumulationRegister>
+			<Role>Администратор</Role>
+			<Role>Организатор</Role>
+			<Role>Судья</Role>
+			<DataProcessor>КонтрольДанныхСоревнований</DataProcessor>
+			<CommonModule>КонтрольДанных</CommonModule>
+			<CommonCommand>ПроверитьДанныеСоревнований</CommonCommand>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

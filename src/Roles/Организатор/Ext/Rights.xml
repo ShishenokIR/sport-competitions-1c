@@ -1495,6 +1495,14 @@
 			<name>InteractiveInsert</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>Start</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveStart</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>BusinessProcess.ПроведениеТурнира</name>
@@ -1522,6 +1530,14 @@
 			<name>InteractiveInsert</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>Start</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveStart</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>Task.ЗадачиСоревнований</name>
@@ -1547,6 +1563,14 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Execute</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveExecute</name>
 			<value>true</value>
 		</right>
 	</object>

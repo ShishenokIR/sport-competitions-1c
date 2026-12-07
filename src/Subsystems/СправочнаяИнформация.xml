@@ -29,6 +29,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.НаименованиеОрганизации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОтветственноеЛицо</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПравилаБаллов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.ЗаполнениеТестовыхДанных</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

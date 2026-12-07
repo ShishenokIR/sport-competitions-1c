@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="9aec34c4-cb83-5d20-849b-c8acfdc6a83b">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СудейскиеНазначения" category="Record">
+				<xr:TypeId>71a4be5f-233b-55ad-87f4-40bea4975d5e</xr:TypeId>
+				<xr:ValueId>9add1fd1-9736-5940-8acb-7e05cd300e75</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СудейскиеНазначения" category="Manager">
+				<xr:TypeId>cf3c2b72-e6d7-5e3f-8626-63fd9553af61</xr:TypeId>
+				<xr:ValueId>f0b9e711-1d90-5673-90fd-63afebb25d5f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СудейскиеНазначения" category="Selection">
+				<xr:TypeId>a21873a3-7190-540e-a9db-5f8e96f1483a</xr:TypeId>
+				<xr:ValueId>c78337ac-9be5-5913-b982-890cce15eaf4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СудейскиеНазначения" category="List">
+				<xr:TypeId>cfad79e2-8793-50cc-a39c-3da4aac6eda6</xr:TypeId>
+				<xr:ValueId>c9b3ba25-5726-5edb-a759-86b11090ca92</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СудейскиеНазначения" category="RecordSet">
+				<xr:TypeId>f6d4e0fb-38a8-56dd-8849-b0a43f26b228</xr:TypeId>
+				<xr:ValueId>e0ed9829-a172-516d-a97c-42131aaaae55</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СудейскиеНазначения" category="RecordKey">
+				<xr:TypeId>029cef2e-fe26-5a3a-b1ed-51694893709d</xr:TypeId>
+				<xr:ValueId>9a3055f7-b05d-5585-abb3-5faf64ed96b0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СудейскиеНазначения" category="RecordManager">
+				<xr:TypeId>df3a2618-8af4-5b77-836d-6bb5c05b9a69</xr:TypeId>
+				<xr:ValueId>b225a01f-a134-50de-8f72-27ddbadfadf1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СудейскиеНазначения</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Судейские назначения</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>Use</FullTextSearch>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="a39a5d0d-6c89-594e-9fde-c52789fba0ee">
+				<Properties>
+					<Name>Соревнование</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Соревнование</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Соревнования</v8:Type>
+					</Type>
+					<FullTextSearch>Use</FullTextSearch>
+					<Master>false</Master>
+					<MainFilter>true</MainFilter>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="ea90cdff-55a0-5e28-b710-969fc9b7e9c1">
+				<Properties>
+					<Name>Дисциплина</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дисциплина</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Дисциплины</v8:Type>
+					</Type>
+					<FullTextSearch>Use</FullTextSearch>
+					<Master>false</Master>
+					<MainFilter>true</MainFilter>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="9fe97dfb-ee65-502d-8115-fcd189d5d954">
+				<Properties>
+					<Name>Этап</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Этап</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Этапы</v8:Type>
+					</Type>
+					<FullTextSearch>Use</FullTextSearch>
+					<Master>false</Master>
+					<MainFilter>true</MainFilter>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="c174f543-87a5-5325-8ac1-52a82e137fc6">
+				<Properties>
+					<Name>ВозрастнаяКатегория</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возрастная категория</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВозрастныеКатегории</v8:Type>
+					</Type>
+					<FullTextSearch>Use</FullTextSearch>
+					<Master>false</Master>
+					<MainFilter>true</MainFilter>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="5617480e-2b7b-5515-8b4c-9f5888e9496e">
+				<Properties>
+					<Name>Судья</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Судья</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Судьи</v8:Type>
+					</Type>
+					<FullTextSearch>Use</FullTextSearch>
+					<Master>false</Master>
+					<MainFilter>true</MainFilter>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

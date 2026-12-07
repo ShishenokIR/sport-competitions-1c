@@ -44,7 +44,7 @@
 				<PictureSize>AutoSize</PictureSize>
 			</Properties>
 			<Events>
-				<Event name="BeforeStart"/>
+				<Event name="BeforeStart">ПроверитьСтарт</Event>
 			</Events>
 		</Start>
 		<ConnectionLine id="2">
@@ -128,7 +128,7 @@
 				<Event name="OnCreateTask"/>
 				<Event name="OnExecute"/>
 				<Event name="CheckExecutionProcessing"/>
-				<Event name="BeforeExecute"/>
+				<Event name="BeforeExecute">ПроверитьЭтап</Event>
 				<Event name="BeforeExecuteInteractively"/>
 			</Events>
 		</Activity>
@@ -213,7 +213,7 @@
 				<Event name="OnCreateTask"/>
 				<Event name="OnExecute"/>
 				<Event name="CheckExecutionProcessing"/>
-				<Event name="BeforeExecute"/>
+				<Event name="BeforeExecute">ПроверитьЭтап</Event>
 				<Event name="BeforeExecuteInteractively"/>
 			</Events>
 		</Activity>
@@ -298,7 +298,7 @@
 				<Event name="OnCreateTask"/>
 				<Event name="OnExecute"/>
 				<Event name="CheckExecutionProcessing"/>
-				<Event name="BeforeExecute"/>
+				<Event name="BeforeExecute">ПроверитьЭтап</Event>
 				<Event name="BeforeExecuteInteractively"/>
 			</Events>
 		</Activity>

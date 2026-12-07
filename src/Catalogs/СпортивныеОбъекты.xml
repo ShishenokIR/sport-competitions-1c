@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="3b3071f4-0e9a-5d55-a874-b421fbb5e98f">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СпортивныеОбъекты" category="Object">
+				<xr:TypeId>f24bf22b-bd21-5f46-b722-e8d2292d2038</xr:TypeId>
+				<xr:ValueId>e6d0cb7d-52b8-5544-b41d-fe2df226f375</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СпортивныеОбъекты" category="Ref">
+				<xr:TypeId>4f032428-b729-54d3-ac46-87dc44f36148</xr:TypeId>
+				<xr:ValueId>cfb5dff3-0a92-5bf5-99f7-81c02972fb65</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СпортивныеОбъекты" category="Selection">
+				<xr:TypeId>236c4c63-0ecd-58c7-b572-d5087b560872</xr:TypeId>
+				<xr:ValueId>c93b3611-dda3-5381-b0fe-66ee4aee14d2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СпортивныеОбъекты" category="List">
+				<xr:TypeId>cfde2b15-1a2b-5c1d-a87f-5c21f6463988</xr:TypeId>
+				<xr:ValueId>0a093b53-ed7b-53d3-849c-13155b9d2edb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СпортивныеОбъекты" category="Manager">
+				<xr:TypeId>55de0ffa-34e9-578a-88a1-0871eef01bac</xr:TypeId>
+				<xr:ValueId>06730d33-060e-51f3-ac84-0d74fa6598b9</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СпортивныеОбъекты</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Спортивные объекты</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>true</Hierarchical>
+			<HierarchyType>HierarchyFoldersAndItems</HierarchyType>
+			<LimitLevelCount>false</LimitLevelCount>
+			<LevelCount>2</LevelCount>
+			<FoldersOnTop>true</FoldersOnTop>
+			<UseStandardCommands>true</UseStandardCommands>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CodeSeries>WholeCatalog</CodeSeries>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+			<EditType>InDialog</EditType>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DataLockControlMode>Managed</DataLockControlMode>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -23,6 +23,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПрограммаСоревнований</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СудейскиеНазначения</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Расписание</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.КалендарьСоревнований</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

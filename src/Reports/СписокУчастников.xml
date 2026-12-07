@@ -6,6 +6,10 @@
 				<xr:TypeId>34852619-14d8-506d-9037-57c8d34b704a</xr:TypeId>
 				<xr:ValueId>4c0097d4-9cec-5f6a-90cf-8e5a9cb19759</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.СписокУчастников" category="Manager">
+				<xr:TypeId>1a8bd71b-296f-55d3-b984-7a062e1165ee</xr:TypeId>
+				<xr:ValueId>9561ee93-58a7-5739-8781-f84d8a82d5c5</xr:ValueId>
+			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
 			<Name>СписокУчастников</Name>

@@ -6,6 +6,10 @@
 				<xr:TypeId>6113f0a0-b617-522a-83ce-90be2cfef0ba</xr:TypeId>
 				<xr:ValueId>15a013c4-588c-5635-a701-7f7f255ae5d7</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.КомандныйЗачет" category="Manager">
+				<xr:TypeId>ebcff5f9-b30b-5695-856a-76c05a090ff9</xr:TypeId>
+				<xr:ValueId>8203768b-ef9f-5560-8fd3-7753d3042592</xr:ValueId>
+			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
 			<Name>КомандныйЗачет</Name>

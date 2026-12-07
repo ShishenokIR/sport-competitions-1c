@@ -6,6 +6,10 @@
 				<xr:TypeId>4679b785-88c0-5001-9ab5-ed64ede219b0</xr:TypeId>
 				<xr:ValueId>37a49c07-009a-559b-afe8-8452a28c724a</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.ИтоговыйПротокол" category="Manager">
+				<xr:TypeId>517591e6-18dd-5a64-8c29-2ab586850684</xr:TypeId>
+				<xr:ValueId>dd86ff45-eb0b-5166-bae7-f28e0b1cb10f</xr:ValueId>
+			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
 			<Name>ИтоговыйПротокол</Name>

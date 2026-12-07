@@ -6,6 +6,10 @@
 				<xr:TypeId>329ecff2-7e60-523e-8384-84dd72c30d2b</xr:TypeId>
 				<xr:ValueId>b6a7bd1c-ffc2-5651-86b1-560681311b25</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.КалендарьСоревнований" category="Manager">
+				<xr:TypeId>ff81d89a-db50-5b61-a337-550f55923df3</xr:TypeId>
+				<xr:ValueId>de7c69a2-72b4-5293-b1c1-5e521d9b1571</xr:ValueId>
+			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
 			<Name>КалендарьСоревнований</Name>

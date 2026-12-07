@@ -6,6 +6,10 @@
 				<xr:TypeId>9e96273b-7dee-5f2f-a619-6037c6c4e694</xr:TypeId>
 				<xr:ValueId>6cb756ae-82bb-5b70-913b-6c25bafe6aa8</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.СтатистикаНаграждения" category="Manager">
+				<xr:TypeId>1ec2afbd-e3b5-5750-946c-4e0efe74cda3</xr:TypeId>
+				<xr:ValueId>24f3cc7b-0591-5fe1-bbb7-f6dd07e6a7b5</xr:ValueId>
+			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
 			<Name>СтатистикаНаграждения</Name>

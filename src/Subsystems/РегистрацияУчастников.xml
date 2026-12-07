@@ -26,6 +26,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Допуски</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.УчастиеВСоревнованиях</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СписокУчастников</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ДопускУчастников</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачиСоревнований</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

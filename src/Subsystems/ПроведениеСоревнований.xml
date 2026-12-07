@@ -20,6 +20,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияРезультатов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СтартовыеНомера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.СпортивныеРезультаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ПроведениеТурнира</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачиСоревнований</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

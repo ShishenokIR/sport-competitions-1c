@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.1.0</Version>
+			<Version>0.2.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -250,9 +250,29 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Constant>НаименованиеОрганизации</Constant>
+			<Constant>ОтветственноеЛицо</Constant>
 			<Catalog>ВидыСпорта</Catalog>
-			<Catalog>СпортивныеОбъекты</Catalog>
+			<Catalog>ВозрастныеКатегории</Catalog>
+			<Catalog>Дисциплины</Catalog>
+			<Catalog>ЕдиницыИзмерения</Catalog>
+			<Catalog>Квалификации</Catalog>
+			<Catalog>Команды</Catalog>
+			<Catalog>Награды</Catalog>
 			<Catalog>Организации</Catalog>
+			<Catalog>Регионы</Catalog>
+			<Catalog>Соревнования</Catalog>
+			<Catalog>СпортивныеОбъекты</Catalog>
+			<Catalog>Спортсмены</Catalog>
+			<Catalog>Судьи</Catalog>
+			<Catalog>Тренеры</Catalog>
+			<Catalog>Этапы</Catalog>
+			<Enum>НаправленияРанжирования</Enum>
+			<Enum>СтатусыДопуска</Enum>
+			<Enum>СтатусыЗаявок</Enum>
+			<Enum>СтатусыРезультата</Enum>
+			<Enum>СтатусыСоревнований</Enum>
+			<Enum>ФорматыУчастия</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

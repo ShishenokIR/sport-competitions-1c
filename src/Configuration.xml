@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.2.0</Version>
+			<Version>0.3.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -250,6 +250,11 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>СправочнаяИнформация</Subsystem>
+			<Subsystem>ПланированиеСоревнований</Subsystem>
+			<Subsystem>РегистрацияУчастников</Subsystem>
+			<Subsystem>ПроведениеСоревнований</Subsystem>
+			<Subsystem>ИтогиСоревнований</Subsystem>
 			<Constant>НаименованиеОрганизации</Constant>
 			<Constant>ОтветственноеЛицо</Constant>
 			<Catalog>ВидыСпорта</Catalog>
@@ -267,6 +272,16 @@
 			<Catalog>Судьи</Catalog>
 			<Catalog>Тренеры</Catalog>
 			<Catalog>Этапы</Catalog>
+			<Document>ПланированиеСоревнования</Document>
+			<Document>ЗаявкаНаУчастие</Document>
+			<Document>РегистрацияУчастников</Document>
+			<Document>ДопускСпортсменов</Document>
+			<Document>НазначениеСудей</Document>
+			<Document>ФормированиеРасписания</Document>
+			<Document>Жеребьевка</Document>
+			<Document>РегистрацияРезультатов</Document>
+			<Document>УтверждениеИтогов</Document>
+			<Document>Награждение</Document>
 			<Enum>НаправленияРанжирования</Enum>
 			<Enum>СтатусыДопуска</Enum>
 			<Enum>СтатусыЗаявок</Enum>

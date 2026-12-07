@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.8.0</Version>
+			<Version>0.9.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -315,6 +315,8 @@
 			<Task>ЗадачиСоревнований</Task>
 			<BusinessProcess>ДопускУчастников</BusinessProcess>
 			<BusinessProcess>ПроведениеТурнира</BusinessProcess>
+			<CommonModule>КонтрольМаршрутов</CommonModule>
+			<CommonCommand>ПроверитьМаршрутыСоревнований</CommonCommand>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

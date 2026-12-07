@@ -32,6 +32,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.ЗаполнениеТестовыхДанных</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонтрольДанныхСоревнований</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.ПроверитьДанныеСоревнований</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.ПроверитьМаршрутыСоревнований</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
